@@ -1,0 +1,102 @@
+{
+  "catalogVersion": "1.0",
+  "language": "ru-RU",
+  "source": "https://lesnoyclub.ru/",
+  "sourceVersion": "v0.5",
+  "provider": {
+    "name": "Лесной клуб",
+    "location": "Романовка, Ленинградская область",
+    "timeZone": "Europe/Moscow",
+    "phone": "+79119452238"
+  },
+  "currency": "RUB",
+  "booking": {
+    "acceptingSubmissionsViaMcp": false,
+    "liveAvailability": false,
+    "requiresConfirmation": true,
+    "instructions": "Даты, совместимость питомцев, итоговую стоимость, оплату и условия отмены согласуйте с владельцем отеля по телефону."
+  },
+  "services": [
+    {
+      "id": "dog-boarding",
+      "name": "Передержка маленькой собаки",
+      "url": "https://lesnoyclub.ru/#pricing",
+      "description": "Собаки мелких и карликовых пород живут в доме без закрытых боксов. Рацион, прогулки и общение с другими собаками согласовываются заранее.",
+      "price": {
+        "amount": 1200,
+        "type": "base",
+        "unit": "dog_day"
+      },
+      "capacityDogs": 5,
+      "requirements": [
+        "Согласовать прививки и особенности здоровья",
+        "Обсудить характер, питание и экстренную связь"
+      ]
+    },
+    {
+      "id": "small-pet-boarding",
+      "name": "Маленькие питомцы",
+      "url": "https://lesnoyclub.ru/#extras",
+      "description": "Передержка небольших животных в собственных клетках по согласованию.",
+      "price": {
+        "amount": 300,
+        "type": "from",
+        "unit": "day"
+      }
+    },
+    {
+      "id": "pet-taxi",
+      "name": "Зоотакси",
+      "url": "https://lesnoyclub.ru/#extras",
+      "description": "Возможность доставки обсуждается индивидуально.",
+      "price": {
+        "amount": 1500,
+        "type": "from",
+        "unit": "service"
+      }
+    },
+    {
+      "id": "grooming",
+      "name": "Груминг",
+      "url": "https://lesnoyclub.ru/#extras",
+      "description": "Комплексный уход для маленьких собак. Перед записью уточняются особенности шерсти и состояние питомца.",
+      "price": {
+        "amount": 450,
+        "type": "from",
+        "unit": "service"
+      },
+      "packages": [
+        {
+          "name": "Чистые лапки",
+          "description": "Мытьё лап, уход за когтями",
+          "amount": 450,
+          "type": "base"
+        },
+        {
+          "name": "Экспресс-уход",
+          "description": "Когти, уши, глаза, лёгкое вычёсывание",
+          "amount": 990,
+          "type": "base"
+        },
+        {
+          "name": "Красавчик",
+          "description": "Купание, сушка, вычёсывание, базовая гигиена",
+          "amount": 1790,
+          "type": "base"
+        },
+        {
+          "name": "Домой красивым",
+          "description": "Купание, сушка, вычёсывание, когти, гигиена",
+          "amount": 2290,
+          "type": "base"
+        },
+        {
+          "name": "Полный груминг",
+          "description": "Купание, сушка, стрижка, гигиена",
+          "amount": 2990,
+          "type": "from"
+        }
+      ]
+    }
+  ]
+}
